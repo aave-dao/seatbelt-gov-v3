@@ -2,7 +2,7 @@
   "lib/aave-helpers": {
     "branch": {
       "name": "main",
-      "rev": "240e7802a970a3d9bb82555bc247a87eb5e3250f"
+      "rev": "84af2081ba4ac462d38da71670f2e5f4a4788194"
     }
   }
 }
