@@ -5,8 +5,8 @@
     "": {
       "name": "seatbelt-gov-v3",
       "dependencies": {
-        "@aave-dao/aave-address-book": "^4.77.8",
-        "@aave-dao/aave-helpers-js": "^1.6.10",
+        "@aave-dao/aave-address-book": "^4.79.0",
+        "@aave-dao/aave-helpers-js": "^1.6.12",
         "@aave-dao/toolbox": "^0.7.0",
         "commander": "^11.1.0",
         "dotenv": "^16.3.1",
@@ -18,9 +18,9 @@
     },
   },
   "packages": {
-    "@aave-dao/aave-address-book": ["@aave-dao/aave-address-book@4.78.0", "", { "peerDependencies": { "viem": "^2.23.5" } }, "sha512-uTLtpiBq5DMlcRfI1q8B0AH1+JU6F/3qi+U0xmOr013cLMq2aW1We5yLK7vFr+hrMywfYbY6Vgr+kGiKyPjrbg=="],
+    "@aave-dao/aave-address-book": ["@aave-dao/aave-address-book@4.79.0", "", { "peerDependencies": { "viem": "^2.23.5" } }, "sha512-7+Fbhi/Trf8KIEgXARPpIaj421BQUtRUqllLblZFzXOzgYmjgB9gxCWQBYGkFg6En2TYjx+gvyBtFatIRAx19Q=="],
 
-    "@aave-dao/aave-helpers-js": ["@aave-dao/aave-helpers-js@1.6.10", "", { "dependencies": { "@aave-dao/aave-address-book": "^4.77.8", "@aave-dao/toolbox": "^0.7.0", "commander": "^14.0.3", "find-object-paths": "^1.1.0", "viem": "^2.45.3", "zod": "^4.3.6" }, "bin": { "aave-helpers-js": "dist/cli.mjs" } }, "sha512-GACx2JYnS0Fd7WxE5Aa/N4PKTDYj/8l7OmOyFGq1sTUDrhflHDCjl19dV3zZ0Rzlg4T4wbqRtfCmH1faIyYxaA=="],
+    "@aave-dao/aave-helpers-js": ["@aave-dao/aave-helpers-js@1.6.12", "", { "dependencies": { "@aave-dao/aave-address-book": "^4.79.0", "@aave-dao/toolbox": "^0.7.0", "commander": "^14.0.3", "find-object-paths": "^1.1.0", "viem": "^2.45.3", "zod": "^4.3.6" }, "bin": { "aave-helpers-js": "dist/cli.mjs" } }, "sha512-QSq7PRFmwE5A25/w9X64fhZ+sSAJVVtrf0QG0CKpix+yQoTdbXBspXg6vVmtBaXDUzzEdmiExLRYj3+GFpQF7w=="],
 
     "@aave-dao/toolbox": ["@aave-dao/toolbox@0.7.0", "", { "dependencies": { "bs58": "^6.0.0", "diff": "^8.0.3", "eventsource": "^4.1.0", "js-yaml": "^4.1.0" }, "peerDependencies": { "prettier": "^3.5.2", "prettier-plugin-solidity": "^1.0.0", "viem": "^2.45.0" } }, "sha512-61+EdhZAVDtmFleKFJFewM4Fy0+pgVdi2IlZoGFRyJPErnC6rhxzM3P1yhQdNmoQrVrhhmy80WQh+I0Hg47rlA=="],
 

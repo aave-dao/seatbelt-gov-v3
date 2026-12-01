@@ -106,9 +106,9 @@ export async function refreshLogs() {
         const currentBlock = await getBlockNumber(client);
         if (pcLastIndexed === 0n) {
           try {
-            rpc = getHyperRPC(gov.CHAIN_ID);
-            if (process.env.HYPER_RPC_API_TOKEN)
-              rpc += `/${process.env.HYPER_RPC_API_TOKEN}`;
+            if (!process.env.HYPER_RPC_API_TOKEN)
+              throw new Error("HyperRPC requires HYPER_RPC_API_TOKEN");
+            rpc = `${getHyperRPC(gov.CHAIN_ID)}/${process.env.HYPER_RPC_API_TOKEN}`;
             client = createPublicClient({
               chain: ChainList[Number(gov.CHAIN_ID) as keyof typeof ChainList],
               transport: http(rpc),
