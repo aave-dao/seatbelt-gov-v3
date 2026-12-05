@@ -8269,5 +8269,24 @@
     ],
     "transactionHash": "0x1853935f07434b69a9f9e176d8398cde684aeba6d4aa6df6fe089183cfb13777",
     "transactionIndex": 2
+  },
+  {
+    "eventName": "PayloadExecuted",
+    "args": {
+      "payloadId": 127
+    },
+    "address": "0x2dc219e716793fb4b21548c0f009ba3af753ab01",
+    "blockHash": "0x328c8a18b85bddd76fae4f3bc84bcf4dcea2c65972b14fbe26e6d99f922b2b1d",
+    "blockNumber": "66453907",
+    "blockTimestamp": "1796481157",
+    "blockTimestampMs": "0x1a2469f0788",
+    "data": "0x000000000000000000000000000000000000000000000000000000000000007f",
+    "logIndex": 85,
+    "removed": false,
+    "topics": [
+      "0xda6084bb0aa902a7f6da10ba185d4aa129414651c90772417eff02a52112af2a"
+    ],
+    "transactionHash": "0xb68225960c590d96d1d2ed28a703a34859e77a66bd25411cdd5e8e31466b29ff",
+    "transactionIndex": 17
   }
 ]
