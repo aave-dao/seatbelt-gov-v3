@@ -10454,6 +10454,41 @@
           "payloadsController": "0xe76EB348E65eF163d85ce282125FF5a7F5712A1d"
         }
       ]
+    },
+    "560": {
+      "state": 1,
+      "payloads": [
+        {
+          "chain": 534352,
+          "payloadId": 60,
+          "payloadsController": "0x6b6B41c0f8C223715f712BE83ceC3c37bbfDC3fE"
+        },
+        {
+          "chain": 1088,
+          "payloadId": 51,
+          "payloadsController": "0x2233F8A66A728FBa6E1dC95570B25360D07D5524"
+        },
+        {
+          "chain": 324,
+          "payloadId": 40,
+          "payloadsController": "0x2E79349c3F5e4751E87b966812C9E65E805996F1"
+        },
+        {
+          "chain": 1868,
+          "payloadId": 9,
+          "payloadsController": "0x44D73D7C4b2f98F426Bf8B5e87628d9eE38ef0Cf"
+        },
+        {
+          "chain": 146,
+          "payloadId": 21,
+          "payloadsController": "0x0846C28Dd54DEA4Fd7Fb31bcc5EB81673D68c695"
+        },
+        {
+          "chain": 1,
+          "payloadId": 519,
+          "payloadsController": "0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5"
+        }
+      ]
     }
   },
   "payloads": {
@@ -11733,6 +11768,9 @@
         },
         "516": {
           "558": true
+        },
+        "519": {
+          "560": true
         }
       }
     },
@@ -12961,6 +12999,9 @@
         },
         "20": {
           "556": true
+        },
+        "21": {
+          "560": true
         }
       }
     },
@@ -13111,6 +13152,9 @@
         },
         "39": {
           "544": true
+        },
+        "40": {
+          "560": true
         }
       }
     },
@@ -13233,6 +13277,9 @@
         },
         "50": {
           "544": true
+        },
+        "51": {
+          "560": true
         }
       }
     },
@@ -13261,6 +13308,9 @@
         },
         "8": {
           "544": true
+        },
+        "9": {
+          "560": true
         }
       }
     },
@@ -15021,6 +15071,9 @@
         },
         "59": {
           "556": true
+        },
+        "60": {
+          "560": true
         }
       }
     }
