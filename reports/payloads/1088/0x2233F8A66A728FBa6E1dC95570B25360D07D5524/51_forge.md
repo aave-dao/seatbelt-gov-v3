@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | oracle | [0x3BBe70e2F96c87aEce7F67A2b0178052f62E37fE](https://explorer.metis.io/address/0x3BBe70e2F96c87aEce7F67A2b0178052f62E37fE) | [0x53fEd8a8BAce9d7BE20B907f0483834c8BEFC1A6](https://explorer.metis.io/address/0x53fEd8a8BAce9d7BE20B907f0483834c8BEFC1A6) |
 | oracleDescription | ETH / USD | Fixed WETH/USD |
-| oracleLatestAnswer | 1499.83 $ | 1367.01 $ |
+| oracleLatestAnswer | 1492.02269442 $ | 1367.01 $ |
 | reserveFactor | 99 % [9900] | 100 % [10000] |
 | maxVariableBorrowRate | 87.7 % | 62.7 % |
 | baseVariableBorrowRate | 5 % | 20 % |
@@ -81,7 +81,7 @@
         "to": "Fixed WETH/USD"
       },
       "oracleLatestAnswer": {
-        "from": "149983000000",
+        "from": "149202269442",
         "to": "136701000000"
       },
       "reserveFactor": {
