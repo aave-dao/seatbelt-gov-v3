@@ -36,7 +36,7 @@
 | --- | --- | --- |
 | oracle | [0xD4a5Bb03B5D66d9bf81507379302Ac2C2DFDFa6D](https://explorer.metis.io/address/0xD4a5Bb03B5D66d9bf81507379302Ac2C2DFDFa6D) | [0x163480C4354f68C639C0be1B768d161E45862F5d](https://explorer.metis.io/address/0x163480C4354f68C639C0be1B768d161E45862F5d) |
 | oracleDescription | METIS / USD | Fixed METIS/USD |
-| oracleLatestAnswer | 1.76512 $ | 1.544 $ |
+| oracleLatestAnswer | 1.75628111 $ | 1.544 $ |
 | reserveFactor | 99 % [9900] | 100 % [10000] |
 
 
@@ -117,7 +117,7 @@
         "to": "Fixed METIS/USD"
       },
       "oracleLatestAnswer": {
-        "from": "176512000",
+        "from": "175628111",
         "to": "154400000"
       },
       "reserveFactor": {
