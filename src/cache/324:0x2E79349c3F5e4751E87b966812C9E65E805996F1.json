@@ -2308,5 +2308,26 @@
     "logType": null,
     "removed": false,
     "blockTimestamp": "1797609137"
+  },
+  {
+    "eventName": "PayloadQueued",
+    "args": {
+      "payloadId": 40
+    },
+    "address": "0x2e79349c3f5e4751e87b966812c9e65e805996f1",
+    "topics": [
+      "0x1c4585f98a2bf1a1dca30917ba110f1b978343c7cce2c703495e5e47d5164456"
+    ],
+    "data": "0x0000000000000000000000000000000000000000000000000000000000000028",
+    "blockHash": "0x7d02d06d7ee1b2e33c0d68548aedcef0dec9c04a1faa366dc6c871ebdb44bc56",
+    "blockNumber": "73485877",
+    "l1BatchNumber": "0x7f72a",
+    "transactionHash": "0x45a080b3dfadc9d3d8c687035e6c377597465b77a997bca93aa13d764c08196d",
+    "transactionIndex": 0,
+    "logIndex": 1,
+    "transactionLogIndex": "0x1",
+    "logType": null,
+    "removed": false,
+    "blockTimestamp": "1797961579"
   }
 ]
