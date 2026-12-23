@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | oracle | [0x3BBe70e2F96c87aEce7F67A2b0178052f62E37fE](https://explorer.metis.io/address/0x3BBe70e2F96c87aEce7F67A2b0178052f62E37fE) | [0x53fEd8a8BAce9d7BE20B907f0483834c8BEFC1A6](https://explorer.metis.io/address/0x53fEd8a8BAce9d7BE20B907f0483834c8BEFC1A6) |
 | oracleDescription | ETH / USD | Fixed WETH/USD |
-| oracleLatestAnswer | 1520.94651858 $ | 1367.01 $ |
+| oracleLatestAnswer | 1518.37539706 $ | 1367.01 $ |
 | reserveFactor | 99 % [9900] | 100 % [10000] |
 | maxVariableBorrowRate | 87.7 % | 62.7 % |
 | baseVariableBorrowRate | 5 % | 20 % |
@@ -22,7 +22,7 @@
 | --- | --- | --- |
 | oracle | [0xf577E512687C83706ccfeD31C1939C75E8ea966F](https://explorer.metis.io/address/0xf577E512687C83706ccfeD31C1939C75E8ea966F) | [0x674D14b87f2302F12f98D02673136285E46733d0](https://explorer.metis.io/address/0x674D14b87f2302F12f98D02673136285E46733d0) |
 | oracleDescription | Capped mDAI/USD | Fixed m.DAI/USD |
-| oracleLatestAnswer | 0.99983487 $ | 1 $ |
+| oracleLatestAnswer | 1.000087 $ | 1 $ |
 | reserveFactor | 99 % [9900] | 100 % [10000] |
 | maxVariableBorrowRate | 61 % | 66 % |
 | baseVariableBorrowRate | 5 % | 20 % |
@@ -36,7 +36,7 @@
 | --- | --- | --- |
 | oracle | [0xD4a5Bb03B5D66d9bf81507379302Ac2C2DFDFa6D](https://explorer.metis.io/address/0xD4a5Bb03B5D66d9bf81507379302Ac2C2DFDFa6D) | [0x163480C4354f68C639C0be1B768d161E45862F5d](https://explorer.metis.io/address/0x163480C4354f68C639C0be1B768d161E45862F5d) |
 | oracleDescription | METIS / USD | Fixed METIS/USD |
-| oracleLatestAnswer | 1.67553 $ | 1.544 $ |
+| oracleLatestAnswer | 1.67493314 $ | 1.544 $ |
 | reserveFactor | 99 % [9900] | 100 % [10000] |
 
 
@@ -46,7 +46,7 @@
 | --- | --- | --- |
 | oracle | [0x0b9cA640284cf2636577703f785D5aEEc466BC56](https://explorer.metis.io/address/0x0b9cA640284cf2636577703f785D5aEEc466BC56) | [0x27F8208F8391deD2c1a1CB55315b374Ad42F07cd](https://explorer.metis.io/address/0x27F8208F8391deD2c1a1CB55315b374Ad42F07cd) |
 | oracleDescription | Capped mUSDC/USD | Fixed m.USDC/USD |
-| oracleLatestAnswer | 0.9997889 $ | 1 $ |
+| oracleLatestAnswer | 0.99980061 $ | 1 $ |
 | reserveFactor | 99 % [9900] | 100 % [10000] |
 | maxVariableBorrowRate | 51 % | 66 % |
 | baseVariableBorrowRate | 5 % | 20 % |
@@ -59,7 +59,7 @@
 | --- | --- | --- |
 | oracle | [0x433636CB0136Cfd75145ccca608Bb548E6C037dE](https://explorer.metis.io/address/0x433636CB0136Cfd75145ccca608Bb548E6C037dE) | [0x85D63728eb217065Fb4E64b1A8eEbb866A59f915](https://explorer.metis.io/address/0x85D63728eb217065Fb4E64b1A8eEbb866A59f915) |
 | oracleDescription | Capped mUSDT/USD | Fixed m.USDT/USD |
-| oracleLatestAnswer | 0.99886 $ | 1 $ |
+| oracleLatestAnswer | 0.99876322 $ | 1 $ |
 | reserveFactor | 99 % [9900] | 100 % [10000] |
 | maxVariableBorrowRate | 51 % | 66 % |
 | baseVariableBorrowRate | 5 % | 20 % |
@@ -81,7 +81,7 @@
         "to": "Fixed WETH/USD"
       },
       "oracleLatestAnswer": {
-        "from": "152094651858",
+        "from": "151837539706",
         "to": "136701000000"
       },
       "reserveFactor": {
@@ -99,7 +99,7 @@
         "to": "Fixed m.DAI/USD"
       },
       "oracleLatestAnswer": {
-        "from": "99983487",
+        "from": "100008700",
         "to": "100000000"
       },
       "reserveFactor": {
@@ -117,7 +117,7 @@
         "to": "Fixed METIS/USD"
       },
       "oracleLatestAnswer": {
-        "from": "167553000",
+        "from": "167493314",
         "to": "154400000"
       },
       "reserveFactor": {
@@ -135,7 +135,7 @@
         "to": "Fixed m.USDC/USD"
       },
       "oracleLatestAnswer": {
-        "from": "99978890",
+        "from": "99980061",
         "to": "100000000"
       },
       "reserveFactor": {
@@ -153,7 +153,7 @@
         "to": "Fixed m.USDT/USD"
       },
       "oracleLatestAnswer": {
-        "from": "99886000",
+        "from": "99876322",
         "to": "100000000"
       },
       "reserveFactor": {
